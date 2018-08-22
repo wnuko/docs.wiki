@@ -1,0 +1,1 @@
+> _Software entities (class, modules, function) should be open for extension, but closed for modification._
