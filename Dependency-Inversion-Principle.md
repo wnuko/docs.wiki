@@ -1,0 +1,1 @@
+> _Depend on abstraction, not on concretions._
